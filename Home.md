@@ -15,10 +15,10 @@ This project is a command-line version of the classic Minesweeper game, built in
     * Custom exceptions and input validation
 
 ## Wiki Index
-1. Setup Instructions
-2. How to Play
-3. Documentation
-4. Known Issues & TODOs
+1. [Setup Instructions](Setup)
+2. [How to Play](How To Play)
+3. [Documentation](Documentation)
+4. [Known Issues & TODO] (Issues and TODO)
 
 ## Contributing
 I welcome contributions! Feel free to submit issues or pull requests.
