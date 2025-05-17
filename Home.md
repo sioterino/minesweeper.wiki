@@ -14,6 +14,9 @@ This project is a command-line version of the classic Minesweeper game, built in
     * Persistent user stats (wins/losses)
     * Custom exceptions and input validation
 
+>[!IMPORTANT]
+> Heavy inspiration from [this project](https://github.com/jesse-rr/CLI_Blackjack) and [this project](https://github.com/Squirrelbear/Minesweeper/)
+
 ## Wiki Index
 1. [Setup Instructions](Setup)
 2. [How to Play](How To Play)
