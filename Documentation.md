@@ -3,7 +3,7 @@ Welcome to the Java CLI Minesweeper documentation.
 This guide provides a brief overview and links to key system components.
 
 ## Index
-1. [User Registration & Authentication] (RegisterAuthentication)
+1. [User Registration & Authentication](RegisterAuthentication)
 2. [Game Logic](GameLogic)
 3. [System Architecture](SysArch)
 
